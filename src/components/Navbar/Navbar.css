@@ -1,0 +1,131 @@
+.navbar {
+  background-color: #000;
+  color: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  z-index: 999;
+  top: 0;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+}
+
+.logo-img {
+  width: 150px;
+  height: auto;
+  margin-right: 8px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a,
+.nav-links span {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.nav-links a:hover,
+.nav-links span:hover {
+  color: #00a2ff;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  background-color: #111;
+  min-width: 200px;
+  border-radius: 6px;
+  padding: 10px 20px;
+  position: absolute;
+  top: 58px;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: hidden;
+  z-index: 100;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  border: 1px solid #222;
+}
+
+.dropdown-items a {
+  display: block;
+  padding: 12px 0;
+  font-size: 16px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid #333;
+}
+.dropdown-items a:last-child {
+  border-bottom: none;
+}
+.dropdown-items a:hover {
+  color: #00a2ff;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  background: white;
+  height: 2px;
+  width: 25px;
+}
+.dropdowntextandIcon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+/* Responsive */
+@media screen and (max-width: 1080px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #000;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 220px;
+    padding: 20px;
+    border: 1px solid #222;
+    border-radius: 6px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+  }
+}
