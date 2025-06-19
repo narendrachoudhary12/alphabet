@@ -3,6 +3,8 @@ import { motion } from "framer-motion";
 import "./Home.css";
 import BizIdeas from "../components/BizIdeas/BizIdeas";
 import Itservices from "../components/Itservices/Itservices";
+import BrandSlider from "../components/BrandSlider/BrandSlider";
+import NewsCarouselSection from "../components/NewsCarouselSection/NewsCarouselSection";
 
 const Home = () => {
     return (
@@ -106,6 +108,8 @@ const Home = () => {
                
             </div>
             <Itservices/>
+            <NewsCarouselSection/>
+            <BrandSlider/>
         </>
 
     );

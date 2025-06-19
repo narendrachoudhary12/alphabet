@@ -78,36 +78,3 @@
   }
 }
 
-
-.scrollingBanner_wrapper {
-  background: linear-gradient(to right, #32cd32, #00cfff, #32cd32);
-  overflow: hidden;
-  white-space: nowrap;
-  width: 100%;
-  padding: 1.2rem 0;
-}
-
-.scrollingBanner_track {
-  display: inline-block;
-  white-space: nowrap;
-  animation: scrollBanner 80s linear infinite;
-}
-
-.scrollingBanner_text {
-  display: inline-block;
-  font-size: 70px;
-  font-weight: bold;
-  color: white;
-  padding: 0 1rem;
-}
-
-@keyframes scrollBanner {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-

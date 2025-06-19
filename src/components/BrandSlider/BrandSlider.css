@@ -1,0 +1,44 @@
+.brandSlider_wrapper {
+background: linear-gradient(to right, #32cd32, #00cfff, #32cd32);
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  padding: 2.6rem 0;
+}
+
+.brandSlider_track {
+  display: flex;
+  align-items: center;
+  animation: brandSliderScroll 20s linear infinite;
+}
+
+.brandSlider_logo {
+  flex: 0 0 auto;
+  padding: 0 4rem;
+}
+
+.brandSlider_logo img {
+  max-height: 70px;
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+}
+
+@keyframes brandSliderScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .brandSlider_logo {
+    padding: 0 1rem;
+  }
+
+  .brandSlider_logo img {
+    max-height: 40px;
+  }
+}
