@@ -1,6 +1,6 @@
 import React from 'react';
 import './Footer.css';
-import { FaFacebookF, FaTwitter, FaInstagram, FaLocationArrow } from "react-icons/fa";
+import {FaLocationArrow } from "react-icons/fa";
 function Footer() {
   return (
     <>

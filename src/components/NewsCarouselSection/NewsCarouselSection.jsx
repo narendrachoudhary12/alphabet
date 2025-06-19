@@ -34,7 +34,7 @@ const NewsCarouselSection = () => {
   const [transitionEnabled, setTransitionEnabled] = useState(true);
   const trackRef = useRef(null);
 
-  const delay = 2000; // 2s interval
+  const delay = 2000;
 
   const extendedItems = [...newsItems, ...newsItems.slice(0, visibleCount)];
 
@@ -51,13 +51,13 @@ const NewsCarouselSection = () => {
 
     setTransitionEnabled(true);
 
-    // if we've reached the cloned slides
+    
     if (index === newsItems.length) {
-      // wait for transition to complete, then jump to start
+     
       setTimeout(() => {
         setTransitionEnabled(false);
         setIndex(0);
-      }, 500); // match the CSS transition duration
+      }, 500); 
     }
   }, [index]);
 
