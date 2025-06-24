@@ -71,6 +71,18 @@ const NewsCarouselSection = () => {
 
   return (
     <div className="newsCarousel_section">
+      <section className="stay-updated-section">
+      <div className="text-wrapper">
+        <h1 className="main-heading">
+          <span>Stay up</span><br />
+          <span>to date</span>
+        </h1>
+        <button className="news-btn">Upcoming News!</button>
+      </div>
+      <p className="side-text">
+        Web designing in a powerful way of just not a profession, how in a passion for our Company. We have a to the idea.
+      </p>
+    </section>
       <div
         ref={(ref) => {
           sliderRef.current = ref;

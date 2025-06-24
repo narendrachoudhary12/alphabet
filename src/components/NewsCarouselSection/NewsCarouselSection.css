@@ -3,6 +3,68 @@
   font-family: "Segoe UI", sans-serif;
   background-color: #fff;
 }
+.stay-updated-section {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background: white;
+  min-height: 60vh;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.text-wrapper {
+  max-width: 60%;
+}
+
+.main-heading {
+  font-size: 6vw;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+  color: black;
+}
+
+.news-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(to right, #28e07c, #00c6ff);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.side-text {
+  max-width: 30%;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .stay-updated-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .text-wrapper,
+  .side-text {
+    max-width: 100%;
+  }
+
+  .main-heading {
+    font-size: 10vw;
+  }
+
+  .side-text {
+    margin-top: 2rem;
+  }
+}
 
 .newsCarousel_intro {
   display: flex;

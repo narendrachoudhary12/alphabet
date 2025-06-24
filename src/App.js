@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar/Navbar";
 import Home from "./Home/Home";
 import Footer from "./components/Footer/Footer";
 import ScrollToTopButton from "./components/ScrollToTopButton/ScrollToTopButton";
+import FloatingPart from "./components/ScrollToTopButton/FloatingPart";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       </Routes>
       <Footer/>
       <ScrollToTopButton/>
+      <FloatingPart/>
     </Router>
   );
 }

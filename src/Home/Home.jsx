@@ -5,6 +5,9 @@ import BizIdeas from "../components/BizIdeas/BizIdeas";
 import Itservices from "../components/Itservices/Itservices";
 import BrandSlider from "../components/BrandSlider/BrandSlider";
 import NewsCarouselSection from "../components/NewsCarouselSection/NewsCarouselSection";
+import ServiceSection from "../components/ServiceSection/ServiceSection";
+import WorkProcess from "../components/WorkProcess/WorkProcess";
+import Testimonials from "../components/Testimonials/Testimonials";
 
 const Home = () => {
     return (
@@ -109,6 +112,9 @@ const Home = () => {
             </div>
             <Itservices/>
             <NewsCarouselSection/>
+            <ServiceSection/>
+            <WorkProcess/>
+            <Testimonials/>
             <BrandSlider/>
         </>
 
