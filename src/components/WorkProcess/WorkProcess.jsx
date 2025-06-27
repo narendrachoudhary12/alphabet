@@ -1,91 +1,164 @@
 import React from "react";
 import "./WorkProcess.css";
-import { motion } from "framer-motion";
 const WorkProcess = () => {
   return (
     <>
-    <section className="wp-container">
-      <div className="wp-inner">
-        <div className="wp-left">
-          <h1 className="wp-title">Our work<br />process</h1>
+    <section className="step-section">
+      <div className="container">
+        <div className="row">
+          <div className="col-xl-7 col-lg-7 col-md-12 col-sm-12">
+            <div className="section-title style2">
+              <div className="title-header section-sm">
+                <h2 className="title-headerh2">Our work</h2>
+                <h2 className="title-headerh2Process">process</h2>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-xl-5 col-lg-5 col-md-12 col-sm-12">
+            <div className="process-desc">
+              <p className="desc-text">
+                Well aware of the existing mobile app market trends to keep tabs on the evolving trend of the industry, to developing high-grade app and manage quality at the top positions standard.
+              </p>
+              <div className="mt-35 res-991-mt-15">
+                <a
+                  className="prt-btn prt-btn-size-md prt-btn-shape-round prt-btn-style-fill prt-btn-color-gradiant"
+                  href="services.html"
+                >
+                  Learning Working Process
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
-        <div className="wp-right">
-          <p className="wp-description">
-            Well aware of the existing mobile app market trends to keep tabs on the evolving
-            trend of the industry, to developing high-grade app and manage quality at the top
-            positions standards.
-          </p>
-          <button className="wp-button">Learning Working Process</button>
+
+        {/* Step Sections */}
+        <div
+          className="row aos-init aos-animate"
+        >
+          {/* Step 1 */}
+          <div className="col-lg-12">
+            <div className="prt-horizontal_sep mt-85 mb-40 res-991-mt-40"></div>
+            <div className="prt-processbox-wrapper">
+              <div className="row">
+                <div className="col-lg-3">
+                  <div className="prt-box-content">
+                    <div className="prt-hovertext1">
+                      <div className="process-num">
+                        <div className="numbers">Step 1</div>
+                      </div>
+                    </div>
+                    <div className="prt-hovertext2">
+                      <div className="process-num">
+                        <div className="numbers">Step 1</div>
+                      </div>
+                    </div>
+                    <div className="prt-box-content-title res-991-pt-0">
+                      <h3 className="prt-box-title-h3">Create</h3>
+                      <p>Web designing in a powerful way of just not a profession, hony. We have a tendency to beve.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="col-lg-9">
+                  <div className="prt-box-image res-991-mt-15">
+                    <img
+                      width="965"
+                      height="240"
+                      className="proces-img img-fluid"
+                      src="/assets/images/service-01.png"
+                      loading="lazy"
+                      alt="Step 1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Step 2 */}
+          <div className="col-lg-12">
+            <div className="prt-horizontal_sep mt-25 mb-40"></div>
+            <div className="prt-processbox-wrapper">
+              <div className="row">
+                <div className="col-lg-9">
+                  <div className="prt-box-image">
+                    <img
+                      width="965"
+                      height="240"
+                      className="proces-img img-fluid"
+                      src="/assets/images/service-05.jpg"
+                      loading="lazy"
+                      alt="Step 2"
+                    />
+                  </div>
+                </div>
+                <div className="col-lg-3">
+                  <div className="prt-box-content res-991-mt-15">
+                    <div className="prt-hovertext1">
+                      <div className="process-num">
+                        <div className="numbers">Step 2</div>
+                      </div>
+                    </div>
+                    <div className="prt-hovertext2">
+                      <div className="process-num">
+                        <div className="numbers">Step 2</div>
+                      </div>
+                    </div>
+                    <div className="prt-box-content-title res-991-pt-0">
+                      <h3 className="prt-box-title-h3">Engage</h3>
+                      <p>Web designing in a powerful way of just not a profession, hony. We have a tendency to beve.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Step 3 */}
+          <div className="col-lg-12">
+            <div className="prt-horizontal_sep mt-25 mb-40 res-991-mt-0 res-991-mb-35"></div>
+            <div className="prt-processbox-wrapper">
+              <div className="row">
+                <div className="col-lg-3">
+                  <div className="prt-box-content">
+                    <div className="prt-hovertext1">
+                      <div className="process-num">
+                        <div className="numbers">Step 3</div>
+                      </div>
+                    </div>
+                    <div className="prt-hovertext2">
+                      <div className="process-num">
+                        <div className="numbers">Step 3</div>
+                      </div>
+                    </div>
+                    <div className="prt-box-content-title res-991-pt-0">
+                      <h3 className="prt-box-title-h3">Analyze</h3>
+                      <p>Web designing in a powerful way of just not a profession, hony. We have a tendency to beve.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="col-lg-9">
+                  <div className="prt-box-image res-991-mt-15">
+                    <img
+                      width="965"
+                      height="240"
+                      className="proces-img img-fluid"
+                      src="/assets/images/service-03.jpg"
+                      loading="lazy"
+                      alt="Step 3"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
-     <section className="ss-container">
-      {/* Step 1 */}
-      <motion.div
-        className="ss-step ss-step-one"
-        whileHover={{ y: -10 }}
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-      >
-        <div className="ss-text-block">
-          <h4 className="ss-step-label">Step 1</h4>
-          <motion.h2
-            className="ss-step-heading"
-            whileHover={{
-              background: "linear-gradient(to right, #00dc9a, #1acdfb)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-            }}
-          >
-            Create
-          </motion.h2>
-          <p className="ss-step-desc">
-            Web designing in a powerful way of just not a profession, hony. We have a tendency to beve.
-          </p>
-        </div>
-        <div className="ss-img-block ss-img-expand">
-          <img
-            src="/assets/images/service-02.jpg"
-            alt="Step 1"
-            className="ss-img"
-          />
-        </div>
-      </motion.div>
 
-      {/* Step 2 */}
-      <motion.div
-        className="ss-step ss-step-two"
-        whileHover={{ y: -10 }}
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-      >
-        <div className="ss-img-block ss-img-expand">
-          <img
-            src="/assets/images/service-02.jpg"
-            alt="Step 2"
-            className="ss-img"
-          />
-        </div>
-        <div className="ss-text-block">
-          <h4 className="ss-step-label">Step 2</h4>
-          <motion.h2
-            className="ss-step-heading"
-            whileHover={{
-              background: "linear-gradient(to right, #00dc9a, #1acdfb)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-            }}
-          >
-            Design
-          </motion.h2>
-          <p className="ss-step-desc">
-            Creativity is what drives us to craft visually stunning and user-centric designs. It’s our thing.
-          </p>
-        </div>
-      </motion.div>
-    </section>
     </>
   );
 };

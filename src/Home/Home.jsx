@@ -111,10 +111,10 @@ const Home = () => {
                
             </div>
             <Itservices/>
-            <NewsCarouselSection/>
             <ServiceSection/>
             <WorkProcess/>
             <Testimonials/>
+            <NewsCarouselSection/>
             <BrandSlider/>
         </>
 

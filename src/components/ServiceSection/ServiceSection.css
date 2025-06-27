@@ -7,14 +7,27 @@
   background: url('/public/assets/images/pagetitle01.png') no-repeat center center/cover;
   z-index: -2;
 }
-
+.row-heading-h3{
+  text-align: right;
+  padding-top: 65px;
+}
+.row-heading-h2{
+  font-size: 150px;
+  line-height: 140px;
+  font-weight: 900;
+}
+.text-base-skin{
+  padding-left: 200px;
+  color: #05c8f9;
+  font-size: 140px;
+}
 .scrolling-content {
   position: relative;
   z-index: 1;
   padding: 100px 20px;
-  background-color: rgba(0, 0, 0, 0.85);
+  background-color: rgba(0, 0, 0, 0.425);
   color: white;
-  min-height: 200vh;
+  min-height: auto;
 }
 
 .heading-section {
@@ -45,34 +58,38 @@
 }
 
 .service-button {
-  background-color: #111;
-  border-radius: 20px;
-  padding: 30px 20px;
+  background-color: none;
+  border: 1px solid hsla(0, 0%, 100%, 0.14);
+  border-radius: 30px;
+  padding: 40px 20px;
   text-align: center;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   font-weight: 600;
   position: relative;
   cursor: pointer;
-  transition: background-color 0.3s;
+  transition: background 0.3s;
+  perspective: 800px;
 }
 
 .service-button:hover {
-  background-color: #222;
+  background: linear-gradient(90deg, #40db5c, #03c7fd 50%, #40db5c);
 }
 
 .hover-image {
   content: '';
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translate(-50%, -80%);
+   position: absolute;
+  bottom: 0;
+  left: 45%;
   width: 50%;
-  max-width: 150px;
-  display: none;
+  transform: rotateX(10deg); 
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .service-button:hover .hover-image {
   display: block;
+  transform: rotateX(10deg);
 }
 
 @media (max-width: 500px) {
