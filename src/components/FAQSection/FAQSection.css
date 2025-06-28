@@ -119,3 +119,39 @@ ul.map-links li a {
     text-decoration: none;
     color: #828282;
 }
+
+@media (max-width: 600px) {
+.faq-title {
+    font-size: 50px;
+    line-height: 50px;
+}
+.faq-toggle-link {
+    font-size: 20px;
+}
+.map-overlay {
+    right: 20px;
+    padding: 20px;
+    width: 400px;
+}
+.map-location-heading {
+    font-size: 20px;
+}
+.map-location-para {
+    font-size: 16px;
+}
+}
+
+@media (max-width: 480px) {
+.faq-title {
+    font-size: 40px;
+}
+.faq-toggle-link {
+    font-size: 18px;
+}
+ul.social-icons {
+    flex-direction: column;
+}
+.map-overlay {
+    width: 320px;
+}
+}

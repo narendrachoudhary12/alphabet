@@ -53,7 +53,7 @@ export default function FAQSection() {
                                     looking.
                                 </p>
                             </div>
-                            <div className="mt-15">
+                            <div>
                                 <h3 className="contact-heading-h3">Social media</h3>
                                 <ul className="social-icons map-links">
                                     <li><a href="https://www.facebook.com/prt.333/" target="_blank" rel="noreferrer">Facebook</a></li>
