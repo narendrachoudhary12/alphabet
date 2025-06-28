@@ -1,7 +1,5 @@
 import React from "react";
 import { FaQuoteLeft, FaStar } from "react-icons/fa";
-import "keen-slider/keen-slider.min.css";
-import { useKeenSlider } from "keen-slider/react";
 import './Testimonials.css';
 
 const testimonials = [
