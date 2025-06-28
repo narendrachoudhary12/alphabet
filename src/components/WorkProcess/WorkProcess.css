@@ -95,3 +95,107 @@
 .prt-processbox-wrapper {
   margin-top: 60px;
 }
+
+@media (max-width: 1380px) {
+ .title-headerh2 {
+  font-size: 120px;
+  margin-left: 10px;
+}
+.title-headerh2Process {
+  font-size: 120px;
+  font-weight: 800;
+  color: #000;
+  line-height: 120px;
+  margin-left: 10px;
+}
+}
+@media (max-width: 1080px) {
+ .title-headerh2 {
+  font-size: 100px;
+  margin-left: 0px;
+}
+.title-headerh2Process {
+  font-size: 100px;
+  line-height: 100px;
+  margin-left: 0px;
+}
+.desc-text {
+    font-size: 16px;
+    line-height: 25px;
+}
+}
+@media (max-width: 990px) {
+  .title-header{
+    display: flex;
+    gap: 10px;
+    line-height: 20px;
+    align-items: center;
+  }
+ .title-headerh2 {
+  font-size: 60px;
+  line-height: 30px;
+  margin: 0px;
+}
+.title-headerh2Process {
+  font-size: 60px;
+  line-height: 30px;
+  margin-left: 0px;
+  margin: 0px;
+}
+.desc-text {
+    font-size: 16px;
+    line-height: 25px;
+}
+}
+@media (max-width: 786px) {
+  .title-header{
+    display: flex;
+    gap: 10px;
+    line-height: 20px;
+    align-items: center;
+  }
+ .title-headerh2 {
+  font-size: 40px;
+  line-height: 20px;
+  margin: 0px;
+}
+.title-headerh2Process {
+  font-size: 40px;
+  line-height: 20px;
+  margin-left: 0px;
+  margin: 0px;
+}
+.desc-text {
+    font-size: 16px;
+    line-height: 25px;
+    margin: 0px;
+}
+.step-section {
+  padding: 80px 10px;
+  background-color: #fff;
+}
+}
+@media (max-width: 440px) {
+  .title-header{
+    display: flex;
+    gap: 10px;
+    line-height: 20px;
+    align-items: center;
+  }
+ .title-headerh2 {
+  font-size: 20px;
+  line-height: 20px;
+  margin: 0px;
+}
+.title-headerh2Process {
+  font-size: 20px;
+  line-height: 20px;
+  margin-left: 0px;
+  margin: 0px;
+}
+.desc-text {
+    font-size: 16px;
+    line-height: 25px;
+    margin: 0px;
+}
+}

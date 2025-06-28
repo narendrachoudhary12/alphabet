@@ -6,7 +6,6 @@
   background-size: cover;
   background-position: center;
   color: white;
-  font-family: 'Segoe UI', sans-serif;
 }
 
 .testimonial-left {
@@ -95,4 +94,11 @@
     display: flex;
     gap: 2rem;
   }
+
+}
+@media (max-width: 768px) {
+  .testimonial-wrapper {
+     padding: 100px 30px;
+  }
+
 }

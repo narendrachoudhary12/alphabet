@@ -24,14 +24,14 @@ function ServiceSection() {
           <div className="row">
             <div className="col-lg-2 col-md-12">
               <div className="position-relative">
-                <h3 className="row-heading-h3 res-991-pt-0">One <br />Platform</h3>
+                <h3 className="row-heading-h3">One <br />Platform</h3>
               </div>
             </div>
 
             <div className="col-lg-10 col-md-12">
-              <div className="position-relative section-sm res-991-mt-10">
+              <div className="position-relative section-sm ">
                 <h2 className="row-heading-h2">Endless</h2>
-                <h2 className="row-heading-h2 pl-220 res-1199-pl-0 res-991-pl-10">
+                <h2 className="row-heading-h2">
                   <span className="text-base-skin">Opportunities</span>
                 </h2>
               </div>
