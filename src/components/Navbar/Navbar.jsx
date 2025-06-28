@@ -89,7 +89,7 @@ const Navbar = () => {
                   transition={{ duration: 0.3 }}
                 >
                   <div className="dropdown-items">
-                    <Link to="/portfolio">Portfolio</Link>
+                    <Link to="/projects">Projects</Link>
                     <Link to="/clients">Clients</Link>
                   </div>
                 </motion.div>

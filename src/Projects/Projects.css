@@ -1,0 +1,137 @@
+/* === Container & Tabs === */
+.projectscontainer {
+  padding: 20px 30px;
+}
+
+.tabsui {
+  margin: 20px 0px !important;
+}
+
+.tab-link-text1 {
+  font-size: 18px !important;
+  border-right: 1px solid #828282;
+  padding: 8px 16px;
+  background: none;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.tab-link-text1:hover,
+.tab-link-text1.active {
+  color: #03c7fd;
+}
+
+
+.featured-imagebox {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 24px;
+  transition: border-radius 0.5s ease-in-out;
+}
+
+.featured-imagebox:hover {
+  border-radius: 40px; 
+}
+
+.featured-link {
+  position: relative;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+/* === Image Styling === */
+.featured-thumbnail img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: inherit;
+}
+
+/* === Gradient Overlay === */
+.imagebox-portfolio-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(64, 219, 92, 0.6), rgba(3, 199, 253, 0.6) 50%, rgba(64, 219, 92, 0.6));
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  z-index: 1;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.featured-imagebox:hover .imagebox-portfolio-bg-overlay {
+  opacity: 0.6;
+}
+
+/* === Content On Image === */
+.imagebox-content-prtfolio {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 2;
+  color: #fff;
+}
+
+/* Categories */
+.category-portfolio {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  margin-right: 5px;
+}
+
+.category-sep {
+  display: inline;
+  margin-right: 5px;
+  color: #fff;
+}
+
+/* Heading */
+.imagebox-heading-portfolio {
+  font-size: 20px;
+  margin-top: 8px;
+}
+
+.imagebox-heading-portfolio-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 30px;
+  line-height: 1.2;
+  transition: color 0.3s ease;
+}
+
+.imagebox-heading-portfolio-link:hover {
+  color: #03c7fd;
+}
+
+/* === Responsive Adjustments === */
+@media (max-width: 768px) {
+  .tab-link-text1 {
+    display: block;
+    border-right: none;
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+    text-align: left;
+  }
+
+  .imagebox-heading-portfolio-link {
+    font-size: 24px;
+  }
+
+  .category-portfolio {
+    font-size: 16px;
+  }
+
+  .imagebox-content-prtfolio {
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+  }
+}
+.tab-link-text2{
+font-size: 18px !important;
+border-right: 1px solid #828282;
+}

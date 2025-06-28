@@ -7,6 +7,7 @@ import ScrollToTopButton from "./components/ScrollToTopButton/ScrollToTopButton"
 import FloatingPart from "./components/ScrollToTopButton/FloatingPart";
 import ContactUs from "./ContactUs/ContactUs";
 import AboutUs from "./AboutUs/AboutUs";
+import Projects from "./Projects/Projects";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/" element={<Home/>} />
         <Route path="/contact-us" element={<ContactUs/>} />
         <Route path="/about-us" element={<AboutUs/>} />
+        <Route path="/projects" element={<Projects/>} />
       </Routes>
       <Footer/>
       <ScrollToTopButton/>
