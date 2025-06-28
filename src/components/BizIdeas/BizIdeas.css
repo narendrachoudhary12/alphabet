@@ -101,4 +101,24 @@
   .bizIdeas_services {
     grid-template-columns: 1fr;
   }
+  .bizIdeas_card {
+    border-bottom: 1px solid #eee;
+    border-right: none;
+}
+.bizIdeas_header{
+    width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 20px;
+}
+}
+@media screen and (max-width: 1300px) {
+  .bizIdeas_header{
+    width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
 }

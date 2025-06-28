@@ -1,8 +1,9 @@
 import React, { useState } from "react";
-import { Link} from "react-router-dom";
+import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import "./Navbar.css";
 import { IoIosArrowDown } from "react-icons/io";
+import { IoMenu } from "react-icons/io5";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -25,8 +26,8 @@ const Navbar = () => {
             onMouseEnter={() => handleMouseEnter("pages")}
             onMouseLeave={handleMouseLeave}
           ><div className="dropdowntextandIcon">
-             <span >Pages </span><IoIosArrowDown />
-           </div>
+              <span >Pages </span><IoIosArrowDown />
+            </div>
             <AnimatePresence>
               {hoveredDropdown === "pages" && (
                 <motion.div
@@ -51,8 +52,8 @@ const Navbar = () => {
             onMouseEnter={() => handleMouseEnter("services")}
             onMouseLeave={handleMouseLeave}
           ><div className="dropdowntextandIcon">
-             <span >Services </span><IoIosArrowDown />
-           </div>
+              <span >Services </span><IoIosArrowDown />
+            </div>
             <AnimatePresence>
               {hoveredDropdown === "services" && (
                 <motion.div
@@ -77,8 +78,8 @@ const Navbar = () => {
             onMouseEnter={() => handleMouseEnter("projects")}
             onMouseLeave={handleMouseLeave}
           ><div className="dropdowntextandIcon">
-             <span >Projects </span><IoIosArrowDown />
-           </div>
+              <span >Projects </span><IoIosArrowDown />
+            </div>
             <AnimatePresence>
               {hoveredDropdown === "projects" && (
                 <motion.div
@@ -103,9 +104,9 @@ const Navbar = () => {
             onMouseEnter={() => handleMouseEnter("blog")}
             onMouseLeave={handleMouseLeave}
           >
-           <div className="dropdowntextandIcon">
-             <span >Blog </span><IoIosArrowDown />
-           </div>
+            <div className="dropdowntextandIcon">
+              <span >Blog </span><IoIosArrowDown />
+            </div>
             <AnimatePresence>
               {hoveredDropdown === "blog" && (
                 <motion.div
@@ -128,10 +129,15 @@ const Navbar = () => {
         </div>
 
         <div className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
-          <span></span>
-          <span></span>
-          <span></span>
+          {menuOpen ? (
+            <span className="close-icon">✕</span>
+          ) : (
+            <>
+             <IoMenu className="menu-icon"/>
+            </>
+          )}
         </div>
+
       </div>
     </nav>
   );

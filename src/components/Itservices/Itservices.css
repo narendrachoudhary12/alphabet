@@ -63,7 +63,7 @@
   border-bottom: 1px solid #ddd;
   padding-bottom: 2rem;
 }
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1080px) {
   .itservices_inner {
     flex-direction: column;
   }
@@ -75,5 +75,45 @@
   .itservices_content p {
     font-size: 1rem;
   }
+  .itservices_image {
+  flex: 1 1 100%;
 }
+.itservices_content {
+    flex: 1 1 100%;
+    width: 80%;
+}
+.itservices_content {
+    flex: 1 1 100%;
+    width: 100%;
+    padding: 10px 20px;
+}}
+@media screen and (max-width: 786px) {
+  .itservices_inner {
+    flex-direction: column;
+  }
 
+  .itservices_content h1 {
+    font-size: 2rem;
+  }
+
+  .itservices_content p {
+    font-size: 1rem;
+  }
+  .itservices_image {
+  flex: 1 1 100%;
+}
+.itservices_content {
+    flex: 1 1 100%;
+    width: 80%;
+}
+.itservices_content {
+    flex: 1 1 100%;
+    width: 100%;
+    padding: 10px 20px;
+}
+.itservices_point:nth-child(1) p,
+.itservices_point:nth-child(2) p {
+  border-bottom: none;
+  padding-bottom: 0px;
+}
+}

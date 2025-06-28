@@ -22,7 +22,7 @@ const Home = () => {
                         animate={{ x: 0, opacity: 1 }}
                         transition={{ duration: 0.8 }}
                     >
-                        Build your
+                        Trusted Hardware
                     </motion.h1>
 
                     <div className="middle-wrapper">
@@ -59,7 +59,7 @@ const Home = () => {
                                 animate={{ x: 0, opacity: 1 }}
                                 transition={{ duration: 0.8, delay: 0.4 }}
                             >
-                                team
+                                Strong
                             </motion.span>
                             <motion.span
                                 className="split-right"
@@ -67,7 +67,7 @@ const Home = () => {
                                 animate={{ x: 0, opacity: 1 }}
                                 transition={{ duration: 0.8, delay: 0.4 }}
                             >
-                                the
+                                Network
                             </motion.span>
                         </div>
                     </div>
@@ -82,7 +82,7 @@ const Home = () => {
                         animate={{ x: 0, opacity: 1 }}
                         transition={{ duration: 0.8, delay: 0.8 }}
                     >
-                        easy way
+                        Smart Solutions
                     </motion.h1>
                 </div>
                 <div className="cta-section">
