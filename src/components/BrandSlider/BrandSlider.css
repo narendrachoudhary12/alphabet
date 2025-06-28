@@ -32,8 +32,10 @@ background: linear-gradient(to right, #32cd32, #00cfff, #32cd32);
   }
 }
 
-/* Responsive */
 @media screen and (max-width: 768px) {
+  .brandSlider_wrapper {
+  padding: 2rem 0;
+}
   .brandSlider_logo {
     padding: 0 1rem;
   }

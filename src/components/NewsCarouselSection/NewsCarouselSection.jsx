@@ -83,6 +83,13 @@ const NewsCarouselSection = () => {
             </div>
           </div>
         </div>
+        <div className="col-xl-8 col-lg-9 col-md-12 col-sm-12 showbelow">
+          <div className="section-title">
+            <div className="title-header">
+              <h2 className="title-headerh2New2">to date</h2>
+            </div>
+          </div>
+        </div>
 
         <div className="col-xl-4 col-lg-6 col-md-12 col-sm-12 blog-sm">
           <div className="process-desc process-desc1">
@@ -103,7 +110,7 @@ const NewsCarouselSection = () => {
           </div>
         </div>
 
-        <div className="col-xl-8 col-lg-9 col-md-12 col-sm-12">
+        <div className="col-xl-8 col-lg-9 col-md-12 col-sm-12 hidebelow">
           <div className="section-title">
             <div className="title-header">
               <h2 className="title-headerh2New2">to date</h2>
