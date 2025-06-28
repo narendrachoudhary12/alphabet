@@ -12,7 +12,7 @@ export default function AwardsSection() {
                             <div className="prt-col-wrapper-bg-layer-inner"></div>
                         </div>
                         <div className="layer-content">
-                            <div className="position-relative">
+                            <div className="position-relatives">
                                 <div className="section-title">
                                     <div className="title-header">
                                         <h2 className="awarssection-title-h2">Awards &amp; achievements</h2>

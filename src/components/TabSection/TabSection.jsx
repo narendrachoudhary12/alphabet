@@ -37,7 +37,7 @@ export default function TabSection() {
 
   return (
     <section className=" tab-section">
-        <div className="row newsCarousel_section-text">
+       <div className="row newsCarousel_section-text">
         <div className="col-xl-8 col-lg-6 col-md-12 col-sm-12">
           <div>
             <div className="section-title">
@@ -46,6 +46,13 @@ export default function TabSection() {
                   Stay up <span></span>
                 </h2>
               </div>
+            </div>
+          </div>
+        </div>
+        <div className="col-xl-8 col-lg-9 col-md-12 col-sm-12 showbelow">
+          <div className="section-title">
+            <div className="title-header">
+              <h2 className="title-headerh2New2">to date</h2>
             </div>
           </div>
         </div>
@@ -69,7 +76,7 @@ export default function TabSection() {
           </div>
         </div>
 
-        <div className="col-xl-8 col-lg-9 col-md-12 col-sm-12">
+        <div className="col-xl-8 col-lg-9 col-md-12 col-sm-12 hidebelow">
           <div className="section-title">
             <div className="title-header">
               <h2 className="title-headerh2New2">to date</h2>
@@ -87,7 +94,7 @@ export default function TabSection() {
                     className={`tab ${activeTab === i ? "active" : ""}`}
                     onClick={() => setActiveTab(i)}
                   >
-                    <button className="tab-links tab-link-text1">{tab}</button>
+                    <button className="tab-links tab-link-text3">{tab}</button>
                   </li>
                 ))}
               </ul>

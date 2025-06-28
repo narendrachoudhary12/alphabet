@@ -24,7 +24,7 @@
 .prt-tabs ul.tabs li.active a {
     color: #05c8f9;
 }
-.tab-link-text1 {
+.tab-link-text3 {
     font-size: 26px;
     line-height: 32px;
     font-weight: 600;
@@ -92,12 +92,29 @@
     left: 0;
     width: 100%;
 }
-.list-border-left:before {
-    position: absolute;
-    content: '';
-    width: 1px;
-    height: 100%;
-    top: 0;
-    right: 20px;
-    background-color: #d9d9d9;
+
+@media (max-width: 786px) {
+.tab-links {
+    padding: 8px 12px;
+}
+.tab-link-text3 {
+    font-size: 22px;
+    line-height: 28px;
+}
+.itservices_container {
+    padding:0rem;
+    background-color: #fff;
+}
+}
+@media (max-width: 500px) {
+.tabs-menu {
+    display: flex;
+    flex-direction: column;
+}
+.tab-style1 .tabs-menu .tab-links:before {
+    display: none;
+}
+.tab-list{
+    padding-left: 0px;
+}
 }

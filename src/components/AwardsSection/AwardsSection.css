@@ -52,3 +52,28 @@
   height: 100%;
   object-fit: cover;
 }
+
+@media (max-width: 786px) {
+.awarssection-title-h2{
+    font-size: 50px;
+    line-height: 40px;
+}
+.Awardtitle-desc{
+    font-size: 16px;
+}
+.award-history-box-para {
+    font-size: 16px;
+}
+}
+@media (max-width: 460px) {
+.awarssection-title-h2{
+    font-size: 40px;
+    line-height: 40px;
+}
+.Awardtitle-desc{
+    font-size: 14px;
+}
+.award-history-box-para {
+    font-size: 14px;
+}
+}

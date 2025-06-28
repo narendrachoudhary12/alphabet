@@ -135,3 +135,9 @@
 font-size: 18px !important;
 border-right: 1px solid #828282;
 }
+
+@media (max-width: 460px) {
+.tab-link-text2{
+border-right: none;
+}
+ }
