@@ -1,11 +1,10 @@
 import React, { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link} from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import "./Navbar.css";
 import { IoIosArrowDown } from "react-icons/io";
 
 const Navbar = () => {
-  const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
   const [hoveredDropdown, setHoveredDropdown] = useState(null);
 
@@ -38,7 +37,7 @@ const Navbar = () => {
                   transition={{ duration: 0.3 }}
                 >
                   <div className="dropdown-items">
-                    <Link to="/about">About</Link>
+                    <Link to="/about-us">About</Link>
                     <Link to="/team">Team</Link>
                   </div>
                 </motion.div>
