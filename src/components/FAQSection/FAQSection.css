@@ -1,0 +1,121 @@
+.faq-container{
+     padding: 60px 30px;
+     background-color: #F6F6F6;
+}
+.faq-title {
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: 600;
+    color: #000;
+}
+.title-desc-faq{
+    font-size: 18px;
+padding-bottom: 15px;
+    margin: 0;
+    color: #828282;
+}
+.contact-heading-h3 {
+    margin-top: 0px;
+    margin-bottom: 25px !important;
+    color: #000 !important;
+    font-size: 26px !important;
+    font-weight: 600 !important;
+}
+ul.social-icons {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    gap: 10px;
+}
+ul.map-links li a {
+    text-decoration: none;
+    border: 1px solid #000;
+    text-align: center;
+    display: block;
+    font-size: 12px;
+    line-height: 22px;
+    padding: 3px 20px;
+    color: #000;
+    font-weight: 700;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+.faq-toggle-link{
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 30px;
+    position: relative;
+}
+ .toggle-faq-border{
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+ }   
+ .faq-toggle-title {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 36px;
+    position: relative;
+    padding: 30px 35px 32px 0;
+    color: #000000;
+}
+
+.faq-toggle-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-weight: 500;
+}
+
+
+.faq-icon {
+  margin-left: 8px;
+  font-size: 0.9rem;
+}
+
+.toggle-content {
+  padding: 10px 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.faq-divider {
+  border-bottom: 1px solid #ddd;
+  margin: 10px 0;
+}
+.google_map{
+    position: relative;
+}
+.map-overlay {
+    position: absolute;
+    right: 40px;
+    top: 16%;
+    padding: 44px 50px 40px 50px;
+    width: 430px;
+    background-color: #fff;
+    box-shadow: 0px 0px 20px -12px rgb(0 0 0 / 30%);
+}
+.map-location-heading{
+    font-size: 28px;
+    color: #000;
+    font-weight: 600;
+}
+
+.map-location-para{
+    font-size: 20px;
+    color: #828282;
+}
+.map-list{
+    padding: 0px;
+}
+.map-list-li{
+    list-style-type: none;
+    padding: 0px;
+    font: 16px;
+}
+.prt-maplink{
+    text-decoration: none;
+    color: #828282;
+}

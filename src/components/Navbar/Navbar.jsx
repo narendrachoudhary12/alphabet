@@ -1,10 +1,11 @@
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import "./Navbar.css";
 import { IoIosArrowDown } from "react-icons/io";
 
 const Navbar = () => {
+  const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
   const [hoveredDropdown, setHoveredDropdown] = useState(null);
 
@@ -124,7 +125,7 @@ const Navbar = () => {
             </AnimatePresence>
           </div>
 
-          <Link to="/contact">Contact Us</Link>
+          <Link to="/contact-us">Contact Us</Link>
         </div>
 
         <div className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>

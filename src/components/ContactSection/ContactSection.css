@@ -1,0 +1,91 @@
+.contactsection-row{
+    padding: 60px 30px;
+}
+.contactus-page-title-row {
+    background-image: url('/public/assets/images/pagetitle01.png');
+}
+.map-contect-form {
+    padding: 48px 50px 25px;
+    border-radius: 0;
+    text-align: left;
+}
+.map-contect-form .section-title h2.title {
+    font-size: 30px;
+    line-height: 40px;
+}
+.wrap-form label {
+    width: 100%;
+    margin: 0;
+}
+.contact-section-title{
+    color: #fff;
+    font-size: 35px;
+}
+.wrap-form.query_form span.text-input {
+    width: 100%;
+    margin: 0 0 20px;
+}
+.wrap-form span.text-input {
+    margin-bottom: 20px;
+    display: block;
+    position: relative;
+}
+.wrap-form.query_form span.text-input input, .wrap-form.query_form span.text-input textarea, .wrap-form.query_form span.text-input select {
+    width: 100%;
+    border-radius: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    background-color: transparent;
+    color: #fff;
+    padding: 15px 20px 10px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+.contactus-spacing-8 {
+    padding: 76px 50px 80px;
+    background-color: #F6F6F6;
+}
+.title-desc-contactus{
+    color: #ccc;
+    font-size: 18px;
+    line-height: 24px;
+}
+.contactus-address-box-text{
+    color: #ccc;
+    font-size: 18px;
+    line-height: 24px;
+}
+.contactus-address-box-link{
+    font-size: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+}
+.contactus-section-title-h2 {
+    color: #000;
+    font-size: 65px;
+    line-height: 70px;
+    font-weight: 500;
+    margin-bottom: 20px;
+
+}
+.contact-address-box {
+    position: relative;
+    display: flex;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #d9d9d9;
+    border-bottom: 1px solid #d9d9d9;
+}
+.contactus-checkbox{
+    display: flex;
+    align-items: center;
+    color: #d9d9d9;
+    gap: 5px;
+    margin-bottom: 30px;
+}
+.contactus-checkbox-Link{
+    text-decoration: none;
+    color: #fff;
+}

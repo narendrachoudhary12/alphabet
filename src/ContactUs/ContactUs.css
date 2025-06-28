@@ -1,0 +1,27 @@
+.contactus-page-title-row {
+    background-image: url('/public/assets/images/pagetitle01.png');
+}
+.contactus-page-title-row-inner {
+    position: relative;
+    width: 100%;
+    padding: 100px 60px;
+    text-align: left;
+}
+.contactus-page-title-heading-title {
+    margin-bottom: 15px;
+    font-size: 30px;
+    line-height: 40px;
+    font-weight: 600;
+    color: #fff;
+    text-transform: capitalize;
+}
+.contactus-breadcrumb-wrapper {
+    z-index: 99;
+    margin: 20px 0 15px;
+    color: #fff;
+    font-size: 18px;
+}
+.contactus-breadcrumb-wrapper-home{
+    text-decoration: none;
+    color: #fff;
+}

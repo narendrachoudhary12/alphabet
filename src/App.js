@@ -5,18 +5,21 @@ import Home from "./Home/Home";
 import Footer from "./components/Footer/Footer";
 import ScrollToTopButton from "./components/ScrollToTopButton/ScrollToTopButton";
 import FloatingPart from "./components/ScrollToTopButton/FloatingPart";
+import ContactUs from "./ContactUs/ContactUs";
 
 function App() {
   return (
-    <Router>
+    <>
       <Navbar />
       <Routes>
         <Route path="/" element={<Home/>} />
+        <Route path="/contact-us" element={<ContactUs/>} />
       </Routes>
       <Footer/>
       <ScrollToTopButton/>
       <FloatingPart/>
-    </Router>
+   </>
+    
   );
 }
 
