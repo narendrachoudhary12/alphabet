@@ -5,6 +5,7 @@ import BrandSlider from '../components/BrandSlider/BrandSlider';
 import Testimonials from '../components/Testimonials/Testimonials';
 import AboutBusiness from '../components/AboutBusiness/AboutBusiness';
 import AwardsSection from '../components/AwardsSection/AwardsSection';
+import TabSection from '../components/TabSection/TabSection';
 
 function AboutUs() {
   return (
@@ -35,6 +36,7 @@ function AboutUs() {
     <AboutBusiness/>
     <AwardsSection/>
     <Testimonials/>
+    <TabSection/>
     <BrandSlider/>
     </>
   )

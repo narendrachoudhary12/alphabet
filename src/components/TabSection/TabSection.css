@@ -1,0 +1,103 @@
+.tab-section{
+    padding: 10px 30px;
+}
+.tabs-menu {
+    display: flex;
+    margin-top: 15px !important;
+    margin-bottom: 25px !important;
+    position: relative;
+    text-align: center;
+}
+.prt-tabs ul.tabs {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+.prt-tabs ul.tabs li:first-child {
+    margin: 0 15px 0 0;
+}
+.prt-tabs ul.tabs li {
+    position: relative;
+    display: inline-block;
+    flex: 1;
+}
+.prt-tabs ul.tabs li.active a {
+    color: #05c8f9;
+}
+.tab-link-text1 {
+    font-size: 26px;
+    line-height: 32px;
+    font-weight: 600;
+    text-align: center;
+}
+.tab-content-h3{
+    font-size: 35px;
+    color: #000;
+    margin-bottom: 20px;
+}
+.tab-content-para{
+    font-size: 18px;
+    color: #828282;
+}
+.tab-list-item{
+    display: flex;
+    list-style-type: none;
+    gap: 10px;
+    align-self: center;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color:#828282;
+}
+.tab-links {
+    margin-right: 15px;
+    margin-left: 15px;
+    padding: 12px 25px;
+    border: none;
+    flex: 1;
+    background-color: transparent;
+    color: #000;
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    text-decoration: none;
+    text-align: left;
+    cursor: pointer;
+}
+.tabs-menu {
+    display: flex;
+    margin-top: 15px !important;
+    margin-bottom: 25px !important;
+    position: relative;
+    text-align: center;
+}
+.tab-style1 .tabs-menu .tab-links:before {
+    position: absolute;
+    content: "";
+    background-image: linear-gradient(to right, #40db5c 0%, #03c7fd 50%, #40db5c 100%) !important;
+    transition: 0.5s;
+    background-size: 200% auto;
+    border-radius: 50%;
+    height: 19px;
+    width: 19px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    top: -10px;
+    z-index: 1;
+}
+.tab-style1 .tabs-menu:after {
+    position: absolute;
+    content: "";
+    border-top: 1px solid #d9d9d9;
+    left: 0;
+    width: 100%;
+}
+.list-border-left:before {
+    position: absolute;
+    content: '';
+    width: 1px;
+    height: 100%;
+    top: 0;
+    right: 20px;
+    background-color: #d9d9d9;
+}
