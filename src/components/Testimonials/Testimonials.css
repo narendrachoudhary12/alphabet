@@ -1,8 +1,8 @@
 .testimonial-wrapper {
   display: flex;
   flex-direction: column;
-  padding: 3rem 2rem;
-  background-image: url('/public/assets/images/bgimg01.png');
+  padding: 120px 60px;
+  background-image: url('/public/assets/images/bg-img-02.png');
   background-size: cover;
   background-position: center;
   color: white;
@@ -10,24 +10,23 @@
 }
 
 .testimonial-left {
-  max-width: 500px;
+  max-width: 300px;
   margin-bottom: 2rem;
 }
 
 .testimonial-left h1 {
-  font-size: 3rem;
+  font-size: 70px;
   font-weight: 700;
 }
 
 .testimonial-left h2 {
-  font-size: 1.5rem;
-  margin-top: 0.5rem;
+  font-size: 30px;
+  margin: 20px 0px;
 }
 
 .testimonial-left p {
-  font-size: 1rem;
+  font-size: 18px;
   color: #b0b0b0;
-  margin-top: 0.5rem;
 }
 
 .testimonial-cards {
@@ -37,31 +36,48 @@
 }
 
 .testimonial-card {
-  flex: 1 1 300px;
+  flex: 1 1 350px;
   background: rgba(0, 0, 0, 0.4);
-  padding: 1.5rem;
-  border-radius: 15px;
-  min-width: 250px;
+  padding: 40px;
+  border-radius: 8px;
+  min-width: 300px;
   backdrop-filter: blur(10px);
   box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  position: relative;
 }
-
+.testimonial-card-titlediv{
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0px;
+}
+.testimonial-card-titlediv-heading{
+  color: #b0b0b0;
+  font-size: 20px;
+}
 .quote-icon {
-  font-size: 1.5rem;
+  position: absolute;
+  font-size: 40px;
   color: #00ff99;
   margin-bottom: 0.5rem;
+  top: -20px;
 }
 
 .stars {
   color: gold;
   margin-bottom: 0.5rem;
+  font-size: 18px;
+  display: flex;
+  gap: 5px;
 }
 
 .testimonial-text {
   font-style: italic;
+  font-size: 18px;
   margin: 0.5rem 0;
 }
-
+.testimonial-author{
+  font-size: 20px;
+}
 @media (min-width: 768px) {
   .testimonial-wrapper {
     flex-direction: row;

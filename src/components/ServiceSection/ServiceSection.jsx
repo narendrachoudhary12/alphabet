@@ -14,7 +14,7 @@ const services = [
   },
 ];
 function ServiceSection() {
-   const [hovered, setHovered] = useState(null);
+  const [hovered, setHovered] = useState(null);
   return (
     <div className="app-container">
       <div className="bg-static-layer"></div>
@@ -24,7 +24,7 @@ function ServiceSection() {
           <div className="row">
             <div className="col-lg-2 col-md-12">
               <div className="position-relative">
-               <h3 className="row-heading-h3 res-991-pt-0">One <br />Platform</h3>
+                <h3 className="row-heading-h3 res-991-pt-0">One <br />Platform</h3>
               </div>
             </div>
 
@@ -49,27 +49,25 @@ function ServiceSection() {
             >
               {service.title}
 
-             <AnimatePresence>
-  {hovered === service.id && (
-    <motion.img
-      key="hover-image"
-      src={service.image}
-      alt={service.title}
-      className="hover-image"
-      initial={{ opacity: 0, y: 100 }}  // 👈 Start 100px lower
-      animate={{ opacity: 1, y: 0 }}    // 👈 Move to original position
-      exit={{ opacity: 0, y: 100 }}     // 👈 Exit moving down again
-      transition={{ duration: 0.5, ease: 'easeOut' }}
-    />
-  )}
-</AnimatePresence>
-
-
+              <AnimatePresence>
+                {hovered === service.id && (
+                  <motion.img
+                    key="hover-image"
+                    src={service.image}
+                    alt={service.title}
+                    className="hover-image"
+                    initial={{ opacity: 0, y: 100 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 100 }}
+                    transition={{ duration: 0.5, ease: 'easeOut' }}
+                  />
+                )}
+              </AnimatePresence>
             </div>
           ))}
         </div>
-        </div>
       </div>
+    </div>
   );
 }
 
