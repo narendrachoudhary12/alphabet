@@ -128,7 +128,10 @@ const WorkProcess = () => {
           <div className="col-xl-5 col-lg-5 col-md-12 col-sm-12">
             <div>
               <p className="desc-text">
-                Well aware of the existing mobile app market trends to keep tabs on the evolving trend of the industry, to developing high-grade app and manage quality at the top positions standard.
+               Reliable Execution. Transparent Steps. Proven Results.
+              </p>
+              <p className="desc-text">
+                We follow a streamlined process to ensure seamless delivery of IT hardware, networking, and surveillance solutions. From understanding your needs to providing long-term support, our team ensures everything is done efficiently and professionally — with zero compromise on quality.
               </p>
               <div className="mt-35">
                 <a className="prt-btn-color-gradiant" href="/services.jsx">
@@ -141,26 +144,33 @@ const WorkProcess = () => {
 
         <ProcessBox
           step="Step 1"
-          title="Create"
-          description="Web designing in a powerful way of just not a profession, hony. We have a tendency to beve."
+          title="Consult"
+          description="Our process starts with understanding your exact needs—whether it’s for office setup, surveillance, or network expansion. We survey, analyze, and advise."
           image="/assets/images/service-01.png"
           reverse={false}
         />
 
         <ProcessBox
           step="Step 2"
-          title="Engage"
-          description="Web designing in a powerful way of just not a profession, hony. We have a tendency to beve."
+          title="Implement"
+          description="From structured cabling to camera installations and system configuration, our certified team handles everything with precision and care."
           image="/assets/images/service-05.jpg"
           reverse={true}
         />
 
         <ProcessBox
           step="Step 3"
-          title="Analyze"
-          description="Web designing in a powerful way of just not a profession, hony. We have a tendency to beve."
+          title="Support"
+          description="After installation, we ensure everything runs smoothly with proactive maintenance, on-call support, and AMC options to keep your systems performing."
           image="/assets/images/service-03.jpg"
           reverse={false}
+        />
+         <ProcessBox
+          step="Step 4"
+          title="Optimize"
+          description="As your needs evolve, we upgrade and scale your systems—adding new devices, improving performance, and securing your infrastructure."
+          image="/assets/images/service-08.png"
+          reverse={true}
         />
       </div>
     </section>

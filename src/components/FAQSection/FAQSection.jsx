@@ -130,20 +130,19 @@ export default function FAQSection() {
                 <div className="map-location">
                   <h3 className="map-location-heading">Find us</h3>
                   <p className="map-location-para">
-                    Schweizer Skischule lohnerhubels goergam Mtrasse 95 CH-3123
-                    Belp
+                    Golapbag, Grand Trunk Rd, Khagragorh, Bardhaman, West Bengal 713104
                   </p>
                   <ul className="map-list">
                     <li className="map-list-li">
                       E-mail :{" "}
                       <Link className="prt-maplink">
-                        altech123@gmail.com
+                        contact@alphabetats.com
                       </Link>
                     </li>
                     <li className="map-list-li">
                       Phone number :{" "}
                       <Link  className="prt-maplink">
-                        +1800 123 456789 99
+                        8967078087 | 9732531277
                       </Link>
                     </li>
                   </ul>

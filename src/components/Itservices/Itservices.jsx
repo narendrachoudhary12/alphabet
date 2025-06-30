@@ -2,10 +2,10 @@ import React from 'react';
 import './Itservices.css';
 import ScrollingBanner from './ScrollingBanner/ScrollingBanner';
 const points = [
-  "Seize opportunities and spark",
-  "Comprehensive test approach",
-  "Experience to share goals success",
-  "Innovate create great solutions."
+  "Seize Opportunities, Spark Growth",
+  "Thorough Testing & Quality Assurance",
+  "Shared Vision, Shared Success",
+  "Innovation that Delivers"
 ];
 function Itservices() {
   return (
@@ -20,12 +20,10 @@ function Itservices() {
           </div>
           <div className="itservices_content">
             <h1>
-              We deal with the <br /> aspects <span>IT Services</span>
+              We Deal with Every  Aspect <br /> <span>of IT Services</span>
             </h1>
             <p>
-              Well aware of the existing mobile app market trends to keep tabs on
-              the evolving trend of the industry, to developing high-grade app and
-              manage quality at the top positions standard.
+              From infrastructure setup to surveillance systems, we provide reliable and cost-effective technology solutions. Our expertise spans across desktops, laptops, servers, CCTV, networking, and IT support—built to boost your business performance.
             </p>
 
             <div className="itservices_points">

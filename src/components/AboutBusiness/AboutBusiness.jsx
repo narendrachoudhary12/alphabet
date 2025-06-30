@@ -21,10 +21,10 @@ function AboutBusiness() {
           <div className="itservices_content">
             <h1>
    
-             Giving your business some<br /><span>orignal ideas</span>
+             Giving Your Business the <br /><span>Power to Perform</span>
             </h1>
             <p>
-             Web designing in a powerful way of just not a profession, however in a passion for our Company. We have a tendency to believe the idea that smart looking.
+             We deliver end-to-end IT hardware, networking, and surveillance solutions that ensure seamless operations, secure infrastructure, and long-term efficiency. Our mission is to empower your business with reliable technology that supports your growth—today and tomorrow.
             </p>
 
             <div className="itservices_points">

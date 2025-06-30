@@ -3,16 +3,57 @@ import './ServiceSection.css';
 import { motion, AnimatePresence } from 'framer-motion';
 const services = [
   {
-    id: 'consultancy',
-    title: 'IT Consultancy',
+    id: 'DESKTOP',
+    title: 'DESKTOP',
+    image: '/assets/images/service-01.png',
+  },
+  {
+    id: 'LAPTOP',
+    title: 'LAPTOP',
     image: '/assets/images/service-02.jpg',
   },
   {
-    id: 'design',
-    title: 'Product Design',
-    image: '/assets/images/service-02.jpg',
+    id: 'PRINTER',
+    title: 'PRINTER',
+    image: '/assets/images/service-03.jpg',
+  },
+  {
+    id: 'CCTV',
+    title: 'CCTV',
+    image: '/assets/images/service-04.png',
+  },
+  {
+    id: 'SERVER',
+    title: 'SERVER',
+    image: '/assets/images/service-05.jpg',
+  },
+  {
+    id: 'PHOTOCOPIER',
+    title: 'PHOTOCOPIER',
+    image: '/assets/images/service-06.jpg',
+  },
+  {
+    id: 'ACCESS CONTROL',
+    title: 'ACCESS CONTROL',
+    image: '/assets/images/service-07.png',
+  },
+  {
+    id: 'ROUTER',
+    title: 'ROUTER',
+    image: '/assets/images/service-08.png',
+  },
+  {
+    id: 'SWITCH',
+    title: 'SWITCH',
+    image: '/assets/images/single-img-14.png',
+  },
+   {
+    id: 'FIREWALL',
+    title: 'FIREWALL',
+    image: '/assets/images/singleimg-04.jpg',
   },
 ];
+
 function ServiceSection() {
   const [hovered, setHovered] = useState(null);
   return (

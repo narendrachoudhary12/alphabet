@@ -4,19 +4,19 @@ import { MdArrowRightAlt } from "react-icons/md";
 const services = [
     {
         icon: "/assets/images/icon-01.png",
-        title: "UI/UX creative design",
+        title: "IT Hardware Supply & Setup",
     },
     {
         icon: "/assets/images/icon-02.png",
-        title: "Visual & graphic design",
+        title: "Enterprise Networking Solutions",
     },
     {
         icon: "/assets/images/icon-03.png",
-        title: "Digital marketing strategy",
+        title: "SECURITY Surveillance",
     },
     {
         icon: "/assets/images/icon-04.png",
-        title: "Effective customer support",
+        title: "Annual Maintenance & IT Support",
     },
 ];
 function BizIdeas() {

@@ -17,7 +17,7 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="navbar-container">
         <div className="logo" onClick={()=>navigate("/")}>
-          <img src="/assets/images/logo-light.svg" alt="Logo" className="logo-img" />
+          <img src="/assets/images/Black-and-White-Minimalist-Professional-Initial-Logo-1.png" alt="Logo" className="logo-img" />
         </div>
 
         <div className={`nav-links ${menuOpen ? "open" : ""}`}>

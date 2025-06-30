@@ -56,7 +56,11 @@
   gap: 1.5rem;
   justify-content: center;
 }
-
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 .service-button {
   background-color: none;
   border: 1px solid hsla(0, 0%, 100%, 0.14);
