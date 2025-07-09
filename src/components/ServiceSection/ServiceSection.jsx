@@ -90,7 +90,7 @@ function ServiceSection() {
             >
               {service.title}
 
-              <AnimatePresence>
+              {/* <AnimatePresence>
                 {hovered === service.id && (
                   <motion.img
                     key="hover-image"
@@ -103,7 +103,7 @@ function ServiceSection() {
                     transition={{ duration: 0.5, ease: 'easeOut' }}
                   />
                 )}
-              </AnimatePresence>
+              </AnimatePresence> */}
             </div>
           ))}
         </div>

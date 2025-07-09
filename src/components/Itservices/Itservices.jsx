@@ -5,7 +5,7 @@ const points = [
   "Seize Opportunities, Spark Growth",
   "Thorough Testing & Quality Assurance",
   "Shared Vision, Shared Success",
-  "Innovation that Delivers"
+  "Drive Innovation, Deliver Impact"
 ];
 function Itservices() {
   return (
@@ -20,7 +20,7 @@ function Itservices() {
           </div>
           <div className="itservices_content">
             <h1>
-              We Deal with Every  Aspect <br /> <span>of IT Services</span>
+              Call Centre <br /> <span>Setup Services</span>
             </h1>
             <p>
               From infrastructure setup to surveillance systems, we provide reliable and cost-effective technology solutions. Our expertise spans across desktops, laptops, servers, CCTV, networking, and IT support—built to boost your business performance.

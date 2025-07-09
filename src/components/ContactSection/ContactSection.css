@@ -41,7 +41,7 @@
     text-transform: capitalize;
 }
 .contactus-spacing-8 {
-    padding: 76px 50px 80px;
+    padding: 52px 50px 80px;
     background-color: #F6F6F6;
 }
 .title-desc-contactus{
@@ -88,11 +88,16 @@
     text-decoration: none;
     color: #fff;
 }
-
+.address-box-heading{
+    font-size: 22px;
+}
 @media (max-width: 1380px) {
 .contactsection-row{
     padding: 60px 0px;
 }
+}
+.address-box-heading{
+    font-size: 20px;
 }
 @media (max-width: 786px) {
     .map-contect-form {

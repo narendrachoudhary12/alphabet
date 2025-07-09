@@ -8,29 +8,54 @@ export default function FAQSection() {
 
     const toggleData = [
         {
-            title: "01. Curious about how to your own UX strategy?",
+            title: "01.  What types of computer hardware do you supply and support?",
             content:
-                "Web designing in a powerful way of just not a profession, however for our Company. We have a tendency to believe the idea that smart looking to believe the idea that smart looking.",
+                "We provide desktops, laptops, servers, storage devices, SSDs/HDDs, SMPS, motherboards, RAM, and peripherals from trusted brands like Dell, HP, Intel, WD, and more.",
         },
         {
-            title: "02. Where Could a Career in UX Take You?",
+            title: "02. Do you offer hardware AMC (Annual Maintenance Contract)?",
             content:
-                "Web designing in a powerful way of just not a profession, however for our Company. We have a tendency to believe the idea that smart looking to believe the idea that smart looking.",
+                "Yes, we offer customized AMC packages for businesses, covering desktops, printers, servers, and networking equipment with regular maintenance and on-call support.",
         },
         {
-            title: "03. What Is a Problem Statement in UX?",
+            title: "03. What networking services do you offer?",
             content:
-                "Web designing in a powerful way of just not a profession, however for our Company. We have a tendency to believe the idea that smart looking to believe the idea that smart looking.",
+                "We provide complete networking solutions including structured cabling, router/switch configuration, firewall setup, access points, LAN/WAN deployment, and enterprise network design.",
         },
         {
-            title: "04. What are the users are facing?",
+            title: "04. Do you set up Wi-Fi networks for offices or homes?",
             content:
-                "Web designing in a powerful way of just not a profession, however for our Company. We have a tendency to believe the idea that smart looking to believe the idea that smart looking.",
+                "Yes, we design and install secured and scalable wireless networks for both commercial and residential clients using the latest routers and access points.",
         },
         {
-            title: "05. What are they trying to?",
+            title: "05. Can you help with slow or unstable network issues?",
             content:
-                "Web designing in a powerful way of just not a profession, however for our Company. We have a tendency to believe the idea that smart looking to believe the idea that smart looking.",
+                "Absolutely. Our team diagnoses performance bottlenecks, optimizes your network, and ensures stable connectivity through proper configuration and upgrades.",
+        },
+         {
+            title: "06. What types of CCTV cameras do you offer?",
+            content:
+                "We supply and install HD, IP, PTZ, dome, bullet, and night vision cameras from brands like CP Plus, Hikvision, and Dahua tailored to your surveillance needs.",
+        },
+         {
+            title: "07. Do you provide remote monitoring setup?",
+            content:
+                "Yes, we enable mobile and remote monitoring via mobile apps or web browsers so you can view your CCTV footage from anywhere.",
+        },
+         {
+            title: "08. What’s the difference between analog and IP cameras?",
+            content:
+                "Analog cameras are budget-friendly and use coaxial cables, while IP cameras offer higher resolution, remote access, and advanced features like motion detection and recording over networks.",
+        },
+         {
+            title: "09. How long is CCTV footage stored?",
+            content:
+                "Storage depends on your hard disk size and recording quality. Typically, a 1TB HDD stores about 15-20 days of continuous recording from 4 cameras at standard quality.",
+        },
+         {
+            title: "10. Do you offer installation and maintenance?",
+            content:
+                "Yes, we offer end-to-end services including CCTV installation, setup, maintenance, upgrades, and technical support.",
         },
     ];
 
@@ -47,10 +72,7 @@ export default function FAQSection() {
                             </div>
                             <div className="title-desc-faq">
                                 <p>
-                                    Web designing in a powerful way of just not a profession,
-                                    however for our Company. We have a tendency to believe the
-                                    idea that smart looking to believe the idea that smart
-                                    looking.
+                                   We specialize in IT sales and services, call centre setup, enterprise networking, and server infrastructure. For us, it's not just about providing products — it's about delivering complete, reliable, and scalable technology solutions. We believe in building long-term partnerships through quality service, expert support, and a deep understanding of our clients' needs.
                                 </p>
                             </div>
                             <div>
@@ -59,6 +81,7 @@ export default function FAQSection() {
                                     <li><a href="https://www.facebook.com/prt.333/" target="_blank" rel="noreferrer">Facebook</a></li>
                                     <li><a href="https://twitter.com/PreyanTechnosys" target="_blank" rel="noreferrer">Twitter</a></li>
                                     <li><a href="https://www.instagram.com/preyan_technosys/" target="_blank" rel="noreferrer">Instagram</a></li>
+                                     <li><a href="https://www.instagram.com/preyan_technosys/" target="_blank" rel="noreferrer">LinkedIn</a></li>
                                 </ul>
                             </div>
                         </div>

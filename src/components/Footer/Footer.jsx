@@ -106,6 +106,28 @@ function Footer() {
                         </a>
                       </li>
                     </ul>
+                    <ul className="footer-social-iconssecond">
+                      <li className="footer-social-icons-item">
+                        <a
+                          href="http://www.facebook.com/alphabettechnologyservices"
+                          target="_blank"
+                          rel="noreferrer"
+                          className="footer-social-icons-link"
+                        >
+                          Linkedin
+                        </a>
+                      </li>
+                      <li className="footer-social-icons-item">
+                        <a
+                          href="http://www.instagram.com/alphabettechnologyservices"
+                          target="_blank"
+                          rel="noreferrer"
+                          className="footer-social-icons-link"
+                        >
+                          Twitter
+                        </a>
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </div>

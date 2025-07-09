@@ -69,11 +69,12 @@
   }
 
   .itservices_content h1 {
-    font-size: 2rem;
+    font-size: 50px;
   }
 
   .itservices_content p {
-    font-size: 1rem;
+    font-size: 0.8rem;
+     margin-bottom: 1rem;
   }
   .itservices_image {
   flex: 1 1 100%;
@@ -93,11 +94,12 @@
   }
 
   .itservices_content h1 {
-    font-size: 2rem;
+    font-size: 40px;
   }
 
   .itservices_content p {
     font-size: 1rem;
+    margin-bottom: 18px;
   }
   .itservices_image {
   flex: 1 1 100%;
