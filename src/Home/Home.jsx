@@ -8,10 +8,12 @@ import NewsCarouselSection from "../components/NewsCarouselSection/NewsCarouselS
 import ServiceSection from "../components/ServiceSection/ServiceSection";
 import WorkProcess from "../components/WorkProcess/WorkProcess";
 import Testimonials from "../components/Testimonials/Testimonials";
+import PopupForm from "../components/PopupForm/PopupForm";
 
 const Home = () => {
     return (
         <>
+        <PopupForm/>
             <section className="hero">
                 <div className="overlay"></div>
                 <div className="hero-content">
